@@ -55,7 +55,6 @@ export default function App() {
     }
   }, [isAuthenticated]);
 
-  // Add task
   async function addTask(event: FormEvent) {
     event.preventDefault();
 
@@ -78,7 +77,6 @@ export default function App() {
     }
   }
 
-  // Complete / activate task
   async function toggleTask(task: Task) {
     try {
       await api.update(task.id, {
@@ -91,7 +89,6 @@ export default function App() {
     }
   }
 
-  // Delete task
   async function deleteTask(id: number) {
     if (!window.confirm("Delete this task?")) return;
 
